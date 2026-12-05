@@ -1,0 +1,32 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+apienv/
+venv/
+.envvenv/
+backend/apienv/
+
+# Django files
+*.log
+media/
+staticfiles/
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+
+# Database backups
+*.sql
+*.sqlite3
+
+# IDE files
+.vscode/
+.idea/
